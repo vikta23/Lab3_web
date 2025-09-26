@@ -1,0 +1,24 @@
+@import url(reset.css);
+@import url(base.css);
+@import url(header.css);
+@import url(sidebar.css);
+@import url(main.css);
+@import url(footer.css);
+@import url(menu.css);
+@import url(bg-overlay.css);
+
+body{
+    margin: auto;
+    max-width: var(--width);
+    overflow-x: hidden;
+}
+.container{
+    width: var(--width);
+    height: var(--hegth);
+    background-color: var(--color-lightblue);
+    color: var(--color-black);
+    font-family: var(--font-family-text);
+    font-size: var(--font-family-text);
+}
+
+

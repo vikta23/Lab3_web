@@ -1,0 +1,57 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');*/
+@font-face {
+    font-family: "Montserrat";
+    src: url("../fonts/Montserrat-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url("../fonts/Montserrat-ExtraBold.ttf");
+    font-weight: 900;
+    font-style: normal;
+}
+
+:root {
+    --color-lightblue: #F9FBFF; /*колір фону*/
+    --color-black: #000000; /*колір основного тексту*/
+    --color-white: #FFFFFF; /*колір заголовка*/
+    --color-blue: #4C87BE;
+
+    --font-family-h: "Montserrat";
+    --font-family-text: "Montserrat";
+    --font-size-h1: 48px; /*для заголовку*/
+    --font-size-h2: 30px; /*для меню */
+    --font-size-h3: 40px; /* для заголовків у вмісті*/
+    --font-size-text: 20px; /*для тексту у вмісті*/
+
+   /* --front-size-sidebar: 32px;
+    --font-size-p: 28px;*/
+
+    --width: 1440px;
+    --hegth: 2700px;
+
+    --width-sidebar: 317px;
+    --hegth-sidebar: 3622px;
+
+    --width-main: 1123px;
+    --hegth-main: 3622px;
+
+    --hegth-menu: 184px;
+    --width-menu: 720px;
+
+    --hegth-header: 184px;
+    --width-header: 720px;
+
+    --width-footer: 1440px;
+    --hegth-footer: 91px;
+
+    --img: 160px;
+
+   --padding-left: 120px;
+    --padding-text: 50px;
+}
+
+/*<div class="footer">
+        <p>березюквікторія2025</p>
+    </div>*/

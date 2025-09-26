@@ -1,0 +1,15 @@
+.header{
+    width: var(--width-header);
+    height: var(--hegth-header);
+    float: left;
+    padding-top: 70px;
+    padding-left: 50px;
+    font-family: var(--font-family-h);
+    color: var(--color-white);
+    font-size: 42px;
+    font-weight: 900;
+    padding-top: 8px;
+    box-sizing: border-box;
+    position: relative;
+}
+

@@ -1,0 +1,51 @@
+.main{
+    width: var(--width-main);
+    float: right;
+    padding: 0px 50px 50px 50px;
+    box-sizing: border-box;
+    font-family: var(--font-family-text);
+    font-size: var(--font-size-text);
+    line-height: 1.6;
+    position: relative;
+    z-index: 10;
+}
+
+.main section {
+    margin-bottom: 50px; /* відступ між секціями */
+}
+
+.main h2 {
+    text-align: center;
+    font-size: var(--font-size-h2);
+    margin-bottom: 20px;
+    color: var(--color-blue);
+    font-weight: bolder;
+}
+
+.main p,
+.main li {
+    margin-bottom: 15px; /* відступи між абзацами і пунктами */
+}
+
+.main ul, .main ol {
+    padding-left: 30px;
+}
+
+
+.main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: var(--font-size-text);
+}
+
+.main th, .main td {
+    border: 1px solid var(--color-blue);
+    padding: 10px 15px;
+    text-align: center;
+}
+
+.main thead {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}

@@ -1,0 +1,33 @@
+.menu{
+    width: var(--width-menu);
+    height: var(--hegth-menu);
+    float: right;
+    font-family: var(--font-family-h);
+    font-size: 24px;
+    font-weight: 1000;
+    padding-top: 25px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1000;
+}
+
+.menu ul{
+    display: grid;
+    grid-template-columns: repeat(2, auto); /* 2 стовпчики */
+    grid-template-rows: repeat(2, auto);    /* 2 рядки */
+    gap: 20px 5px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li a{
+    color: var(--color-blue);
+    text-decoration: none;
+}
+
+
+.menu ul li a:hover{
+    color: var(--color-black);
+    text-decoration: underline ;
+}

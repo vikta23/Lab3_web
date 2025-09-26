@@ -1,0 +1,14 @@
+.footer{
+    height: var(--hegth-footer);
+    width: var(--width-footer);
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+.footer p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: var(--color-blue);
+}

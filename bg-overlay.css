@@ -1,0 +1,35 @@
+.bg-overlay {
+    position: relative;
+    z-index: 1;
+
+    /* Набір кастомних змінних зі значеннями за замовчуванням */
+    --bg-img: url('../img/blue.png'); /* заміни шлях на актуальний */
+    --bg-top: auto;
+    --bg-right: auto;
+    --bg-bottom: auto;
+    --bg-left: auto;
+    --bg-width: 200px;
+    --bg-height: 200px;
+    --bg-opacity: 0.4;
+    --bg-rotate: 0deg;
+}
+
+.bg-overlay::before {
+    content: "";
+    position: absolute;
+    top: var(--bg-top);
+    right: var(--bg-right);
+    bottom: var(--bg-bottom);
+    left: var(--bg-left);
+    width: var(--bg-width);
+    height: var(--bg-height);
+    background-image: var(--bg-img);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    opacity: var(--bg-opacity);
+    z-index: -1;
+    pointer-events: none;
+    transform: rotate(var(--bg-rotate, 0deg));
+
+}
